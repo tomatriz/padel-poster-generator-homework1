@@ -1,0 +1,32 @@
+{
+  "gpu": "Tesla T4",
+  "model": "stabilityai/sd-turbo",
+  "modality": "image",
+  "assets_generated": 10,
+  "startup_seconds": 0.001228,
+  "model_load_seconds": 13.908326,
+  "median_generation_seconds": 0.556692,
+  "generation_seconds_all": [
+    0.641296,
+    0.549051,
+    0.557301,
+    0.555282,
+    0.557898,
+    0.549965,
+    0.564777,
+    0.555989,
+    0.556083,
+    0.598444
+  ],
+  "cost_projection": {
+    "n_assets": 1000,
+    "comparable_gpu": "Nebius L40S preemptible",
+    "hourly_rate_usd": 0.75,
+    "rate_source": "DataTalksClub module README pricing table, checked 2026-11-29",
+    "rate_source_url": "https://github.com/DataTalksClub/production-ai-agents-for-media-generation/tree/main/01-consistent-media-generation-on-serverless-gpus",
+    "formula": "((startup + model_load + N * median_generation) / 3600 * hourly_rate) / N",
+    "projected_cost_per_asset_usd": 0.00011888
+  },
+  "actual_incremental_cash_charge_usd": 0.0
+}
+
