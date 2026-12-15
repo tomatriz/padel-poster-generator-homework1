@@ -1,0 +1,16 @@
+{
+  "reviews": {
+    "h100_k01_illustration.png": "RETRY",
+    "2b_gift_under_stars.webp": "RETRY"
+  },
+  "review_count": 2,
+  "batches": 1,
+  "clips": null,
+  "tool_calls": [
+    "generate_keyframe_options",
+    "review_image",
+    "review_image",
+    "generate_keyframe_options"
+  ],
+  "output": "I have to stop here \u2014 the system won't generate any more keyframe batches, and no keyframe ever passed review, so I can't make a video.\n\n**Why there is no video for Emma's card:**\n\n1. **First round of keyframes (2 options):**\n   - *2b_gift_under_stars.webp* \u2014 **RETRY**: it showed a red-haired child's face close-up looking through the telescope, which breaks the \"no people or faces\" rule, and it was missing the small decorated Christmas tree and wrapped presents from the brief.\n   - *h100_k01_illustration.png* \u2014 **RETRY**: otherwise a good scene, but it had a readable artist signature (\"LS'14\") in the bottom-right corner, which breaks the \"no readable text or letters\" rule.\n\n2. **Second round:** I prepared corrected prompts (no people/faces, tree + presents added, \"no text/signature/watermark\" added), but the keyframe generator stopped before producing any new images, so there was nothing new to review.\n\nSince neither option got a PASS, no video clip was generated. If you'd like, ask me again later and I can retry \u2014 the corrected prompts are ready to go."
+}

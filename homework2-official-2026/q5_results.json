@@ -1,0 +1,128 @@
+{
+  "model": "zai-org/GLM-5.3-Flash",
+  "shorter_brief": false,
+  "results": [
+    {
+      "case": "02-first-image.png",
+      "trial": 1,
+      "reference": "PASS",
+      "verdict": "PASS",
+      "matches": true,
+      "tokens": 932
+    },
+    {
+      "case": "02-first-image.png",
+      "trial": 2,
+      "reference": "PASS",
+      "verdict": "PASS",
+      "matches": true,
+      "tokens": 1647
+    },
+    {
+      "case": "02-first-image.png",
+      "trial": 3,
+      "reference": "PASS",
+      "verdict": "PASS",
+      "matches": true,
+      "tokens": 942
+    },
+    {
+      "case": "02-first-image.png",
+      "trial": 4,
+      "reference": "PASS",
+      "verdict": "PASS",
+      "matches": true,
+      "tokens": 1157
+    },
+    {
+      "case": "02-first-image.png",
+      "trial": 5,
+      "reference": "PASS",
+      "verdict": "PASS",
+      "matches": true,
+      "tokens": 1044
+    },
+    {
+      "case": "2b_gift_under_stars.webp",
+      "trial": 1,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 2404
+    },
+    {
+      "case": "2b_gift_under_stars.webp",
+      "trial": 2,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 2376
+    },
+    {
+      "case": "2b_gift_under_stars.webp",
+      "trial": 3,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 2368
+    },
+    {
+      "case": "2b_gift_under_stars.webp",
+      "trial": 4,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 2554
+    },
+    {
+      "case": "2b_gift_under_stars.webp",
+      "trial": 5,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 2321
+    },
+    {
+      "case": "h100_k01_illustration.png",
+      "trial": 1,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 1409
+    },
+    {
+      "case": "h100_k01_illustration.png",
+      "trial": 2,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 1315
+    },
+    {
+      "case": "h100_k01_illustration.png",
+      "trial": 3,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 1214
+    },
+    {
+      "case": "h100_k01_illustration.png",
+      "trial": 4,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 1245
+    },
+    {
+      "case": "h100_k01_illustration.png",
+      "trial": 5,
+      "reference": "RETRY",
+      "verdict": "RETRY",
+      "matches": true,
+      "tokens": 1184
+    }
+  ],
+  "pass_count": 5,
+  "matches": 15
+}

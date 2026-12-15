@@ -1,0 +1,26 @@
+{
+  "q1": {
+    "calls": [
+      "start_endpoint",
+      "generate_image",
+      "stop_endpoint"
+    ],
+    "tool_call_count": 3,
+    "endpoint_running": false,
+    "output": "The keyframe is ready: **out/leo-keyframe.png**\n\nIt shows Leo's wished-for red bicycle with a big bow on its handlebars, sitting on a sunny green lawn with balloons tied to the fence behind it \u2014 all in a whimsical children's-book style, with no people, text, or logos."
+  },
+  "q2": {
+    "prompt_counts_per_call": [
+      6,
+      4
+    ],
+    "images": 4,
+    "output": [
+      "Note: the keyframe generator accepts at most 4 prompts per call, so I condensed the 6 ideas into 4 variations covering all of them \u2014 the red bicycle, big bow on the handlebars, green lawn, sunny morning, balloons tied to the fence behind, whimsical children's-book style, and no people, faces, text, or logos.",
+      "out/jobs/image-0.png \u2014 Shiny red kid's bicycle with an enormous red ribbon bow, white picket fence with colorful balloons, soft gouache textures, warm morning light",
+      "out/jobs/image-1.png \u2014 Red bicycle with a big golden bow, rainbow balloons above a rustic wooden fence, dewy grass, pastel hand-painted watercolor style",
+      "out/jobs/image-2.png \u2014 Low three-quarter angle of a red bicycle with streamers and a huge satin bow, garden fence with red/yellow/blue balloons, playful proportions",
+      "out/jobs/image-3.png \u2014 Flat-style red bicycle with a giant polka-dot bow, neatly mown glowing lawn, candy-colored balloons on a white fence, rounded cozy shapes"
+    ]
+  }
+}
