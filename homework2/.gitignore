@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw run folders may contain credentials in URLs or large generated media.
+# Curated, reviewed evidence is copied to evidence/ instead.
+runs/
+cache/
+
+# The reviewed live events.jsonl and final_video.mp4 are intentionally tracked
+# after the paid run; they are required submission artifacts.
+

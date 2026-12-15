@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "run_id": "20261214T202455Z-d316",
+  "steps": 11,
+  "judge_calls": 2,
+  "attempts": {
+    "keyframe": 1,
+    "video": 1
+  },
+  "accept_rate": 0.5,
+  "rejected_share": 0.0,
+  "llm_tokens": 10626,
+  "latency_s": [
+    3.906
+  ],
+  "video_latency_s": [
+    58.303
+  ],
+  "cost_by_step": {
+    "llm": 0.0008509,
+    "judge": 0.0030513,
+    "keyframe": 0.0008788500000000001,
+    "video": 0.03805890277777778
+  },
+  "marginal_cost_usd": 0.04283995277777778,
+  "possible_duplicates": 0,
+  "stop_reason": "done",
+  "fixture_run": true,
+  "session_spend_usd": null
+}
