@@ -19,5 +19,8 @@ El código fuente consultado es el de los notebooks
 y [2.4](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/2f2c3b3726daef0df1cde12fb3c9c48f72163183/02-multi-agent-media-workflows/code/04-judge-loop.ipynb).
 
 El formulario mostraba el plazo **14 de diciembre de 2026 a las 20:59, hora de
-Santiago**, ya vencido cuando se revisó. Además, exige iniciar sesión para
-guardar o enviar respuestas. No se ha enviado el formulario.
+Santiago**, ya vencido cuando se revisó. La sesión del usuario permitió el
+envío y el sitio confirmó **“Submission recorded”** el 14 de diciembre de
+2026 a las 22:59, hora de Santiago. Se enviaron las seis respuestas y el enlace
+de GitHub. El campo opcional de Learning in Public quedó vacío.
+
