@@ -1,0 +1,24 @@
+{
+  "run_id": "hw3-padel-20261221",
+  "records": 200,
+  "completed_records": 200,
+  "outcome": "completed",
+  "job_ids": ["aijob-e00sdzf0b792dd3sfk", "aijob-e00ep2k12jwv51tdbf", "aijob-e00wgw2ef3w6htks5r", "aijob-e00mbxty42mbhhek2e", "aijob-e00jssa26482mmx5dv", "aijob-e00pkpsn5jhatqbaz3", "aijob-e00ve8xtk8egs568ag", "aijob-e00bvyb5335f3sa756", "aijob-e00jcm8mndkrhqqr2v", "aijob-e00yjj6yzpezbf1hnd", "aijob-e00fpzxpbxp33vmbf3"],
+  "interrupted_job_id": "aijob-e00yjj6yzpezbf1hnd",
+  "replacement_job_id": "aijob-e00fpzxpbxp33vmbf3",
+  "peak_parallel_jobs": 8,
+  "first_submitted_at": "2026-12-21T19:27:54.233477Z",
+  "last_finished_at": "2026-12-21T20:03:44.677344098Z",
+  "actual_wall_min": 35.84,
+  "total_cost_usd": 4.50,
+  "cost_basis": "Estimate using observed H100 spot price USD 2.137/GPU-hour, Job runtimes including cancelled and replacement attempts, plus storage allowance. Final billing was delayed.",
+  "accepted_illustrations": 200,
+  "reviewed_illustrations": 0,
+  "acceptance_basis": "200 passed technical decode, nonblank, and hash checks; no Token Factory semantic review was performed",
+  "completed_before_interruption": 20,
+  "generated_on_resume": 0,
+  "regenerated_count": 0,
+  "original_image_generation_events": 20,
+  "resume_image_generation_events": 0
+}
+
